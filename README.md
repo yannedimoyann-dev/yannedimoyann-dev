@@ -3,7 +3,7 @@
 <p align="center">Je construis l'image d'un projet de bout en bout, de la prise de vue à la publication.</p>
 
 <p align="center">
-  <a href="https://yannedimoyann-dev.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-ff4d2a?style=for-the-badge&logoColor=white" alt="Portfolio"></a>
+  <a href="https://yannedimoyann-dev.github.io/portfolio-/"><img src="https://img.shields.io/badge/Portfolio-ff4d2a?style=for-the-badge&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.youtube.com/@%C3%A7atourne123action"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.instagram.com/cato_urne"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.tiktok.com/@catouneaction"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
@@ -55,7 +55,7 @@
 
 ### 📂 Sur ce GitHub
 
-- [`portfolio`](https://github.com/yannedimoyann-dev/portfolio) : mon site portfolio, en ligne sur GitHub Pages
+- [`portfolio-`](https://github.com/yannedimoyann-dev/portfolio-) : mon site portfolio, en ligne sur GitHub Pages
 
 
 ### 📬 Un projet ? Parlons-en.
